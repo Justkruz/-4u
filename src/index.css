@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  :root {
+    --bg: #05070a;
+    --panel-bg: rgba(10, 15, 25, 0.8);
+    --accent: #00e5ff;
+    --border: rgba(0, 229, 255, 0.2);
+    --text: #e0f2f1;
+    --text-dim: #94a3b8;
+  }
+
+  body {
+    @apply bg-[#05070a] text-[#e0f2f1] overflow-hidden;
+    background-image: 
+      radial-gradient(circle at 50% 50%, #112244 0%, transparent 70%),
+      linear-gradient(rgba(0, 229, 255, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 229, 255, 0.05) 1px, transparent 1px);
+    background-size: 100% 100%, 40px 40px, 40px 40px;
+  }
+}

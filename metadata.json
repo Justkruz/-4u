@@ -1,0 +1,6 @@
+{
+  "name": "Zeckendorf Transistor CAD",
+  "description": "A high-fidelity CAD and simulation environment for Fibonacci-based voltage-bucket transistor architectures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
